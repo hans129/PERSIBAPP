@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PERSIB APP</string>
+    <string name="title_persib">PERSIB</string>
+    <string name="subtitle_app">Application about all information</string>
+    <string name="btn_breaking_news">Breaking News</string>
+    <string name="btn_schedule">Schedule</string>
+    <string name="btn_ticket">Ticket</string>
+    <string name="btn_history">History</string>
+    <string name="profile">Profile</string>
+</resources>
