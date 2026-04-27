@@ -11,7 +11,9 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <!-- HEADER WITH BACK BUTTON -->
         <RelativeLayout
+            android:id="@+id/header_history"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="#FFEB3B"
@@ -46,6 +48,7 @@
             android:orientation="vertical"
             android:padding="16dp">
 
+            <!-- MATCH 1 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -109,6 +112,7 @@
                     android:textSize="14sp" />
             </LinearLayout>
 
+            <!-- MATCH 2 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -172,6 +176,7 @@
                     android:textSize="14sp" />
             </LinearLayout>
 
+            <!-- MATCH 3 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -235,6 +240,7 @@
                     android:textSize="14sp" />
             </LinearLayout>
 
+            <!-- MATCH 4 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
