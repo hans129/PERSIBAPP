@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_persib"
@@ -11,7 +12,6 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- HEADER -->
         <RelativeLayout
             android:id="@+id/header_history"
             android:layout_width="match_parent"
@@ -29,7 +29,8 @@
                 android:contentDescription="Back"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackgroundBorderless"/>
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:tint="#000000" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -49,7 +50,6 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- DESKRIPSI -->
             <TextView
                 android:id="@+id/tv_desc_history"
                 android:layout_width="match_parent"
@@ -59,9 +59,8 @@
                 android:textSize="14sp"
                 android:fontFamily="@font/noto_serif"
                 android:layout_marginBottom="20dp"
-                android:alpha="0"/> <!-- Start hidden -->
+                android:alpha="0"/>
 
-            <!-- LIGA SUPER -->
             <LinearLayout
                 android:id="@+id/item_trophy_1"
                 android:layout_width="match_parent"
@@ -71,7 +70,7 @@
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:gravity="center_vertical"
-                android:alpha="0"> <!-- Start hidden -->
+                android:alpha="0">
 
                 <ImageView
                     android:layout_width="80dp"
@@ -102,7 +101,6 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- PERSERIKATAN -->
             <LinearLayout
                 android:id="@+id/item_trophy_2"
                 android:layout_width="match_parent"
@@ -112,7 +110,7 @@
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:gravity="center_vertical"
-                android:alpha="0"> <!-- Start hidden -->
+                android:alpha="0">
 
                 <ImageView
                     android:layout_width="80dp"
@@ -143,7 +141,6 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- PIALA PRESIDEN -->
             <LinearLayout
                 android:id="@+id/item_trophy_3"
                 android:layout_width="match_parent"
@@ -153,7 +150,7 @@
                 android:padding="16dp"
                 android:layout_marginBottom="16dp"
                 android:gravity="center_vertical"
-                android:alpha="0"> <!-- Start hidden -->
+                android:alpha="0">
 
                 <ImageView
                     android:layout_width="80dp"

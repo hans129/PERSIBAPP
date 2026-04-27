@@ -6,7 +6,6 @@
     android:background="@drawable/bg_persib"
     android:padding="24dp">
 
-    <!-- Container Utama -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -35,7 +34,6 @@
             android:fontFamily="@font/noto_serif"
             android:gravity="center"/>
 
-        <!-- Frame untuk Logo -->
         <FrameLayout
             android:layout_width="250dp"
             android:layout_height="250dp"
