@@ -11,6 +11,7 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+        <!-- HEADER -->
         <TextView
             android:id="@+id/txtMatch"
             android:layout_width="wrap_content"
@@ -24,6 +25,7 @@
             android:fontFamily="@font/noto_serif"
             android:letterSpacing="0.05"/>
 
+        <!-- CARD UTARA -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -92,6 +94,7 @@
             </LinearLayout>
         </LinearLayout>
 
+        <!-- CARD VIP -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -165,6 +168,7 @@
             android:layout_height="0dp"
             android:layout_weight="1" />
 
+        <!-- BOTTOM CHECKOUT PANEL -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
