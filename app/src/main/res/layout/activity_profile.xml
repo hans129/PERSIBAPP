@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<<<<<<< HEAD
     xmlns:app="http://schemas.android.com/apk/res-auto"
+=======
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_persib"
@@ -11,6 +14,10 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+<<<<<<< HEAD
+=======
+        <!-- HEADER WITH BACK BUTTON -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
         <RelativeLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -26,8 +33,12 @@
                 android:contentDescription="Back"
                 android:clickable="true"
                 android:focusable="true"
+<<<<<<< HEAD
                 android:background="?attr/selectableItemBackgroundBorderless"
                 app:tint="#000000" />
+=======
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
 
             <TextView
                 android:layout_width="wrap_content"
@@ -58,6 +69,10 @@
                     android:src="@drawable/profile"/>
             </FrameLayout>
 
+<<<<<<< HEAD
+=======
+            <!-- NAME -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -67,6 +82,10 @@
                 android:textStyle="bold"
                 android:fontFamily="@font/poppins_bold" />
 
+<<<<<<< HEAD
+=======
+            <!-- VERIFIED STATUS -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
             <LinearLayout
                 android:id="@+id/btn_edit_profile"
                 android:layout_width="match_parent"
@@ -81,7 +100,11 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@android:drawable/ic_menu_myplaces"
+<<<<<<< HEAD
                     app:tint="#FFFFFF" />
+=======
+                    android:tint="#FFFFFF" />
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -94,6 +117,11 @@
                     android:background="?attr/selectableItemBackground" />
             </LinearLayout>
 
+<<<<<<< HEAD
+=======
+
+            <!-- Syarat dan Ketentuan -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
             <LinearLayout
                 android:id="@+id/btn_terms"
                 android:layout_width="match_parent"
@@ -108,7 +136,11 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@android:drawable/ic_menu_agenda"
+<<<<<<< HEAD
                     app:tint="#FFFFFF" />
+=======
+                    android:tint="#FFFFFF" />
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -120,6 +152,11 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
+<<<<<<< HEAD
+=======
+
+            <!-- Hubungi Kami -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
             <LinearLayout
                 android:id="@+id/btn_contact"
                 android:layout_width="match_parent"
@@ -134,7 +171,11 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@android:drawable/ic_menu_call"
+<<<<<<< HEAD
                     app:tint="#FFFFFF" />
+=======
+                    android:tint="#FFFFFF" />
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -146,6 +187,10 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
+<<<<<<< HEAD
+=======
+            <!-- Logout -->
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
             <LinearLayout
                 android:id="@+id/btn_logout"
                 android:layout_width="match_parent"
@@ -160,7 +205,11 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@android:drawable/ic_lock_power_off"
+<<<<<<< HEAD
                     app:tint="#FFFFFF" />
+=======
+                    android:tint="#FFFFFF" />
+>>>>>>> a3886aca2565e8664b2b2ce4e1607547dee0559b
 
                 <TextView
                     android:layout_width="wrap_content"
