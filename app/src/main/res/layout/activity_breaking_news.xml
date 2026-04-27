@@ -11,7 +11,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- HEADER -->
 
         <RelativeLayout
             android:id="@+id/header_history"
